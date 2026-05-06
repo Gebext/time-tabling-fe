@@ -1,4 +1,5 @@
-/code/GA2.ipynb
-venv
-production/__pycache__/
-# production/
+backend/
+code/
+dataset/
+hasil/
+production/
